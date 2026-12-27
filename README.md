@@ -12,7 +12,7 @@
 
 **ArchitectIQ** is an enterprise-grade AI system design simulation and optimization engine. It ingests system architecture diagrams, transforms them into directed NetworkX graph topologies, simulates discrete-event workloads under dynamic traffic patterns, discovers performance bottlenecks through AI root-cause analysis, synthesizes Pareto-optimal candidate architectures via multi-objective genetic algorithms (NSGA-II), and validates system resilience using chaos fault-injection experiments.
 
-The platform is designed around a **stateless, in-memory execution architecture** requiring zero external SQL/NoSQL databases, backed by an automated CI/CD pipeline, continuous observability, and a 7-gate DevSecOps framework.
+The platform is designed around a **stateless, in-memory execution architecture** requiring zero external SQL/NoSQL databases, backed by an automated CI/CD pipeline, continuous observability, and a 7-gate DevSecOps framework
 
 ---
 
