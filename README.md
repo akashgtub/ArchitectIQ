@@ -1,4 +1,4 @@
-# ArchitectIQ — Enterprise DevOps, DevSecOps & AI Architecture Engineering Platform
+# ArchitectIQ — Enterprise DevOps, DevSecOps & AI Architecture Engineering Platform.
 
 [![CI/CD Bridge](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions%20%2B%20Jenkins-blue?style=flat-square&logo=jenkins)](https://github.com/akashgtub/ArchitectIQ)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI%20%28Python%203.11%29-009688?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com)
